@@ -1,0 +1,3 @@
+◦ Designed and fabricated an ESP32-based PCB for real-time water level sensing with wireless data transmission.
+◦ Developed a deployable solution with a 3D-printed enclosure and web dashboard for monitoring and analytics.
+◦ Enabled data-driven water conservation through actionable insights on usage trends and tank availability
